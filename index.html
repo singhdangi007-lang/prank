@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🍕 YOUR PIZZA FATE 🍕</title>
+    <style>
+        body {
+            background: #FF6B6B;
+            color: white;
+            font-family: 'Comic Sans MS', cursive;
+            text-align: center;
+            padding: 50px;
+        }
+        button {
+            background: #4ECDC4;
+            border: none;
+            padding: 15px;
+            font-size: 20px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        #result {
+            margin-top: 30px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔮 WHAT DOES YOUR PIZZA ORDER SAY ABOUT YOU? 🔮</h1>
+    <button onclick="revealFate()">CLICK TO FIND OUT</button>
+    <div id="result"></div>
+
+    <script>
+        function revealFate() {
+            const fortunes = [
+                "You're a PINEAPPLE ON PIZZA person. Controversial. Bold. 🤯",
+                "You eat pizza crust-first. Sociopath energy. 🚨",
+                "You'd share your last slice... but only if they're cute. 😏",
+                "You pretend to like 'fancy pizza' but just want extra cheese. 🧀",
+                "You microwave cold pizza. The FBI is on their way. 🚔"
+            ];
+            const randomFortune = fortunes[Math.floor(Math.random() * fortunes.length)];
+            document.getElementById("result").innerHTML = randomFortune;
+        }
+    </script>
+</body>
+</html>
